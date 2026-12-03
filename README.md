@@ -3,7 +3,6 @@
 ## Overview
 
 A machine learning project exploring and comparing six Fully Connected Neural Network configurations for image classification using PyTorch.
-
 The models were developed to classify 28×28 grayscale images of clothing items from the Fashion-MNIST dataset into 10 categories.
 
 ## Methodology
