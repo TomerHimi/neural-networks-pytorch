@@ -2,7 +2,7 @@
 
 ## Overview
 
-A PyTorch-based machine learning project exploring six Fully Connected Neural Network configurations for image classification using the Fashion-MNIST dataset. The objective is to investigate the effects of different network architectures, activation functions, regularization techniques, and optimization settings on classification performance.
+A PyTorch-based project exploring six Fully Connected Neural Network configurations for image classification using the Fashion-MNIST dataset. The objective is to investigate the effects of different network architectures, activation functions, regularization techniques, and optimization settings on classification performance.
 
 ## Methodology
 
@@ -14,4 +14,4 @@ A PyTorch-based machine learning project exploring six Fully Connected Neural Ne
 
 ## Usage
 
-Run `python main.py` to train the selected network configuration and generate `test_y`, containing the predicted class labels for the samples in `test_x`. The Fashion-MNIST dataset is downloaded automatically if it is not already available.
+Run `python main.py` to train the selected network configuration and generate `test_y`, containing the predicted class labels for the samples in `test_x`.
