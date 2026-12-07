@@ -15,7 +15,3 @@ The models were developed to classify 28×28 grayscale images of clothing items 
 - Hyperparameter tuning, including learning rates and batch sizes.
 - Model training and evaluation using training, validation, and test datasets.
 - Selection of the best-performing configuration based on the experimental results.
-
-## Collaboration
-
-Developed jointly with CUCUMBER an OrSN Company.
