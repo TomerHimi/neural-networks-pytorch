@@ -6,11 +6,11 @@ A PyTorch-based project exploring six Fully Connected Neural Network configurati
 
 ## Methodology
 
-- Design and implementation of six Fully Connected Neural Network configurations with varying depths and hidden-layer dimensions.
+- Implementation of six Fully Connected Neural Network architectures (A–F) with varying depths and hidden-layer dimensions.
 - Exploration of ReLU and Sigmoid activation functions across different network configurations.
-- Application of Dropout and Batch Normalization to investigate their effects on model training.
-- Experimentation with different optimizers and hyperparameters, including learning rates and batch sizes.
-- Model training and validation using an 80/20 split of the Fashion-MNIST training dataset, followed by evaluation on the separate test dataset.
+- Application of Dropout and Batch Normalization techniques.
+- Configuration of training hyperparameters, including optimizer, learning rate, and batch size.
+- Training using an 80/20 split of the Fashion-MNIST training dataset, followed by evaluation on the official test set and generation of predictions for the provided test data.
 
 ## Usage
 
