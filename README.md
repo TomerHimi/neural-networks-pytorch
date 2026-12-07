@@ -2,16 +2,16 @@
 
 ## Overview
 
-A machine learning project exploring and comparing six Fully Connected Neural Network configurations for image classification using PyTorch.
-The models were developed to classify 28×28 grayscale images of clothing items from the Fashion-MNIST dataset into 10 categories.
+A PyTorch-based machine learning project exploring six Fully Connected Neural Network configurations for image classification using the Fashion-MNIST dataset. The objective is to investigate the effects of different network architectures, activation functions, regularization techniques, and optimization settings on classification performance.
 
 ## Methodology
 
-- Design and implementation of six Fully Connected Neural Network configurations using PyTorch.
-- Experimentation with network architectures and hidden-layer sizes.
-- Application of ReLU and Sigmoid activation functions.
-- Exploration of Dropout and Batch Normalization methods.
-- Comparison of SGD and Adam optimizers across different model configurations.
-- Hyperparameter tuning, including learning rates and batch sizes.
-- Model training and evaluation using training, validation, and test datasets.
-- Selection of the best-performing configuration based on the experimental results.
+- Design and implementation of six Fully Connected Neural Network configurations with varying depths and hidden-layer dimensions.
+- Exploration of ReLU and Sigmoid activation functions across different network configurations.
+- Application of Dropout and Batch Normalization to investigate their effects on model training.
+- Experimentation with different optimizers and hyperparameters, including learning rates and batch sizes.
+- Model training and validation using an 80/20 split of the Fashion-MNIST training dataset, followed by evaluation on the separate test dataset.
+
+## Usage
+
+Run `python main.py` to train the selected network configuration and generate `test_y`, containing the predicted class labels for the samples in `test_x`. The Fashion-MNIST dataset is downloaded automatically if it is not already available.
